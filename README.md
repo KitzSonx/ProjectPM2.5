@@ -16,6 +16,10 @@ python -m streamlit run app.py
 
 Live readings depend on the configured data source.
 
+## Usage example
+
+Run the Streamlit app with the command above. With a data source configured, use the dashboard to review the readings collected for the school monitoring project.
+
 ## License
 
 [MIT](./LICENSE)
